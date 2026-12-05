@@ -13,7 +13,7 @@ importers:
         version: 5.9.2(@standard-schema/spec@1.1.0)(react-hook-form@7.92.0(@types/react@19.3.0)(react@19.3.1))(zod@4.6.7)
       '@recharts/devtools':
         specifier: github:recharts/devtools
-        version: https://codeload.github.com/recharts/devtools/tar.gz/bb8620768b497a1707027d44f78d4e09d7758ff0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(recharts@3.10.1(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))
+        version: https://codeload.github.com/recharts/devtools/tar.gz/bb8620768b497a1707027d44f78d4e09d7758ff0(@types/react@19.3.0)(react-is@19.3.1)(redux@5.0.1)
       '@tabler/icons-react':
         specifier: ^3.37.1
         version: 3.52.0(react@19.3.1)
@@ -616,17 +616,6 @@ packages:
   '@recharts/devtools@https://codeload.github.com/recharts/devtools/tar.gz/bb8620768b497a1707027d44f78d4e09d7758ff0':
     resolution: {gitHosted: true, integrity: sha512-zK6NGf2kvEpdZ9wR0c62focHy4eIRMNTK4TexC4fsTXtcepRoHXrFg6VKrmZpRAimNYA12WJtVpU4hXZ680NMg==, tarball: https://codeload.github.com/recharts/devtools/tar.gz/bb8620768b497a1707027d44f78d4e09d7758ff0}
     version: 0.0.19
-    peerDependencies:
-      react: ^18.0.0 || ^19.0.0
-      react-dom: ^18.0.0 || ^19.0.0
-      recharts: ^3.9.0 || >=3.11.0-canary.6 <4.0.0
-    peerDependenciesMeta:
-      react:
-        optional: true
-      react-dom:
-        optional: true
-      recharts:
-        optional: true
 
   '@reduxjs/toolkit@2.14.0':
     resolution: {integrity: sha512-m/PxMwRe0xLL6XUsAgy0YjInklHcfi9uMwFhJk+QINqjxqPvyc89T5cMjszA5bDmTE0gwGc7zr9LRO4gL+mhaw==}
@@ -1650,8 +1639,8 @@ packages:
   magic-string@1.4.5:
     resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
 
-  minimatch@11.0.9:
-    resolution: {integrity: sha512-KCFkfyjqerNlSstjlhIGNXIKZGA/6O4V4RlhZ+Dsr621SPPw0mzlypE9D9ZOoPiVefHID+j7/XuMMlqfD/F60Q==}
+  minimatch@11.0.10:
+    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -2631,13 +2620,17 @@ snapshots:
 
   '@protobufjs/utf8@1.1.2': {}
 
-  '@recharts/devtools@https://codeload.github.com/recharts/devtools/tar.gz/bb8620768b497a1707027d44f78d4e09d7758ff0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(recharts@3.10.1(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1))':
+  '@recharts/devtools@https://codeload.github.com/recharts/devtools/tar.gz/bb8620768b497a1707027d44f78d4e09d7758ff0(@types/react@19.3.0)(react-is@19.3.1)(redux@5.0.1)':
     dependencies:
       culori: 4.0.2
     optionalDependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       recharts: 3.10.1(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
+    transitivePeerDependencies:
+      - '@types/react'
+      - react-is
+      - redux
 
   '@reduxjs/toolkit@2.14.0(@types/react@19.3.0)(react-redux@9.3.1(@types/react@19.3.0)(react@19.3.1)(redux@5.0.1))(react@19.3.1)':
     dependencies:
@@ -3027,7 +3020,7 @@ snapshots:
       '@typescript-eslint/types': 8.73.0
       '@typescript-eslint/visitor-keys': 8.73.0
       debug: 4.4.3(supports-color@7.2.0)
-      minimatch: 11.0.9
+      minimatch: 11.0.10
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@5.9.3)
@@ -3523,7 +3516,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  minimatch@11.0.9:
+  minimatch@11.0.10:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.0.13
